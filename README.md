@@ -1,5 +1,5 @@
 # AI-Health-Guardian
-AOverview
+Overview
 
 HealthGuardian is a web-based application designed to assess the risk of heart-related health issues using a rule-based prediction approach. The system analyzes user inputs and provides personalized health insights along with preventive recommendations.
 
